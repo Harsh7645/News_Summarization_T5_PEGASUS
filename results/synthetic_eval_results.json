@@ -1,0 +1,16 @@
+{
+  "dataset": "Synthetic Indian News",
+  "num_examples": 112,
+  "t5_scores": {
+    "rouge1": 38.73,
+    "rouge2": 19.12,
+    "rougeL": 29.39,
+    "rougeLsum": 30.06
+  },
+  "pegasus_scores": {
+    "rouge1": 36.16,
+    "rouge2": 17.69,
+    "rougeL": 27.26,
+    "rougeLsum": 27.75
+  }
+}

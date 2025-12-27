@@ -1,0 +1,17 @@
+# Models
+models/t5_model/model.safetensors
+models/pegasus_model/model.safetensors
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
